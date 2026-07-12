@@ -1,0 +1,11 @@
+-Kopek artik yuruyebilir,azicik ziplayabilir,tek basina yemek yiyebilir.
+-Kopek kuyruk sallar dil cikarir.
+-Basina dokununca gozlerini kisar.
+-Yemek yiyince mutlu olur.
+-Arada bir yatagin ustundeki havuc oyuncuguna ulasmaya calisir ama ziplayamaz.(havuc kilidi acilmadan once)
+-Hedef %60 tamamlanirsa kopek beslenebilir.
+-Hedef 2 gun ustuste %80 tamamlanirsa havuc kilidi acilir(havuc tekrar geri alinmaz)
+-Hedef 3 gun ustuste %90 tamamlanirsa kopekle top oynama kilidi acilir(bu hak da tekrar alinmaz)
+-Birkac gun hedef %60 nin altinda kalirsa kopek olur,her gecen gun ay biraz daha yaklasir, ve kopek aydan korktugu icin ustu kapali yuvasinda saklanir.
+-Hedefin %60 in altina indigi her gun ay korkunclasir ve yakinlasir,ayrica kopek beslenemez.
+-7 gun boyunca kopek canli tuttulduysa bi sonraki haftaya gecilir ama haftanin sonunda veya ortasinda kopek can sinirini dusup olurse haftanin basina tekrar donulur.
